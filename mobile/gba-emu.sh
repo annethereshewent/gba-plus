@@ -15,7 +15,7 @@ cd RustXcframework2.xcframework/ios-arm64/Headers
 
 sed -i '' "s/RustXcframework/RustXcframework2/g" module.modulemap
 
-mkdir Rustxcframework2
+mkdir RustXcframework2
 mv gba-emulator-mobile.h ./RustXcframework2/gba-emulator-mobile.h
 mv module.modulemap ./RustXcframework2/module.modulemap
 mv SwiftBridgeCore.h ./RustXcframework2/SwiftBridgeCore.h
@@ -26,7 +26,7 @@ cd ios-arm64_x86_64-simulator/Headers
 
 sed -i '' "s/RustXcframework/RustXcframework2/g" module.modulemap
 
-mkdir gba-emulator
+mkdir RustXcframework2
 mv gba-emulator-mobile.h ./RustXcframework2/gba-emulator-mobile.h
 mv module.modulemap ./RustXcframework2/module.modulemap
 mv SwiftBridgeCore.h ./RustXcframework2/SwiftBridgeCore.h
@@ -37,7 +37,7 @@ cd macos-arm64_x86_64/headers
 
 sed -i '' "s/RustXcframework/RustXcframework2/g" module.modulemap
 
-mkdir gba-emulator
+mkdir RustXcframework2
 mv gba-emulator-mobile.h ./RustXcframework2/gba-emulator-mobile.h
 mv module.modulemap ./RustXcframework2/module.modulemap
 mv SwiftBridgeCore.h ./RustXcframework2/SwiftBridgeCore.h
